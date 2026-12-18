@@ -1,0 +1,126 @@
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { useAuth, ROLE } from '../../context/AuthContext';
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+export default function RegisterOwner() {
+  const { t } = useTranslation();
+  const { register } = useAuth();
+  const navigate = useNavigate();
+
+  const [form, setForm] = useState({
+    full_name: '',
+    email: '',
+    password: '',
+    phone: '',
+    location: '',
+  });
+  const [fieldErrors, setFieldErrors] = useState({});
+  const [formError, setFormError] = useState(null);
+  const [loading, setLoading] = useState(false);
+
+  const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
+
+  const validate = () => {
+    const errs = {};
+    if (!form.full_name.trim()) errs.full_name = t('auth.errors.nameRequired');
+    else if (form.full_name.trim().length < 2 || form.full_name.trim().length > 150) {
+      errs.full_name = t('auth.errors.nameLength');
+    }
+    if (!form.email.trim()) errs.email = t('auth.errors.emailRequired');
+    else if (!EMAIL_RE.test(form.email.trim())) errs.email = t('auth.errors.emailInvalid');
+    if (!form.password) errs.password = t('auth.errors.passwordRequired');
+    else if (form.password.length < 8) errs.password = t('auth.errors.passwordTooShort');
+    else if (form.password.length > 128) errs.password = t('auth.errors.passwordTooLong');
+    else if (!/[A-Za-z\u0600-\u06FF]/.test(form.password) || !/\d/.test(form.password)) {
+      errs.password = t('auth.errors.passwordComposition');
+    }
+    return errs;
+  };
+
+  const onSubmit = async (e) => {
+    e.preventDefault();
+    setFormError(null);
+    const errs = validate();
+    setFieldErrors(errs);
+    if (Object.keys(errs).length > 0) return;
+
+    setLoading(true);
+    try {
+      const payload = {
+        role: ROLE.OWNER,
+        full_name: form.full_name.trim(),
+        email: form.email.trim().toLowerCase(),
+        password: form.password,
+      };
+      if (form.phone.trim()) payload.phone = form.phone.trim();
+      if (form.location.trim()) payload.location = form.location.trim();
+
+      await register(payload);
+      navigate('/login?registered=1', { replace: true });
+    } catch (err) {
+      const body = err?.response?.data?.error;
+      if (body?.code === 'conflict' && body.details) setFieldErrors(body.details);
+      else if (body?.code === 'validation_error' && body.details) setFieldErrors(body.details);
+      else if (err?.response?.status >= 500 || !err?.response) setFormError(t('auth.errors.network'));
+      else setFormError(t('auth.errors.generic'));
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const input = 'w-full rounded-lg border border-brand-mist bg-brand-bg px-3 py-2 text-brand-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20 disabled:opacity-60';
+
+  return (
+    <section className="container-x flex min-h-[60vh] flex-col justify-center py-16">
+      <div className="mx-auto w-full max-w-md rounded-2xl bg-white p-8 shadow-soft">
+        <h1 className="text-2xl font-extrabold text-brand-ink">{t('auth.registerOwner.title')}</h1>
+        <p className="mt-2 text-sm text-brand-muted">{t('auth.registerOwner.subtitle')}</p>
+
+        {formError && (
+          <div role="alert" className="mt-4 rounded-lg bg-red-50 p-3 text-sm text-red-700">{formError}</div>
+        )}
+
+        <form onSubmit={onSubmit} noValidate className="mt-6 space-y-4">
+          <div>
+            <label htmlFor="full_name" className="mb-1 block text-sm font-medium text-brand-ink">{t('auth.fields.fullName')}</label>
+            <input id="full_name" className={input} value={form.full_name} onChange={set('full_name')} disabled={loading} />
+            {fieldErrors.full_name && <p className="mt-1 text-xs text-red-600">{fieldErrors.full_name[0] || fieldErrors.full_name}</p>}
+          </div>
+          <div>
+            <label htmlFor="email" className="mb-1 block text-sm font-medium text-brand-ink">{t('auth.fields.email')}</label>
+            <input id="email" type="email" autoComplete="email" className={input} value={form.email} onChange={set('email')} disabled={loading} />
+            {fieldErrors.email && <p className="mt-1 text-xs text-red-600">{fieldErrors.email[0] || fieldErrors.email}</p>}
+          </div>
+          <div>
+            <label htmlFor="password" className="mb-1 block text-sm font-medium text-brand-ink">{t('auth.fields.password')}</label>
+            <input id="password" type="password" autoComplete="new-password" className={input} value={form.password} onChange={set('password')} disabled={loading} />
+            {fieldErrors.password && <p className="mt-1 text-xs text-red-600">{fieldErrors.password[0] || fieldErrors.password}</p>}
+          </div>
+          <div>
+            <label htmlFor="phone" className="mb-1 block text-sm font-medium text-brand-ink">{t('auth.fields.phoneOptional')}</label>
+            <input id="phone" className={input} value={form.phone} onChange={set('phone')} disabled={loading} />
+            {fieldErrors.phone && <p className="mt-1 text-xs text-red-600">{fieldErrors.phone[0] || fieldErrors.phone}</p>}
+          </div>
+          <div>
+            <label htmlFor="location" className="mb-1 block text-sm font-medium text-brand-ink">{t('auth.fields.locationOptional')}</label>
+            <input id="location" className={input} value={form.location} onChange={set('location')} disabled={loading} />
+            {fieldErrors.location && <p className="mt-1 text-xs text-red-600">{fieldErrors.location[0] || fieldErrors.location}</p>}
+          </div>
+
+          <button type="submit" disabled={loading}
+            className="w-full rounded-lg bg-brand px-4 py-2.5 font-semibold text-white transition hover:bg-brand-deep focus:outline-none focus:ring-2 focus:ring-brand/40 disabled:opacity-60">
+            {loading ? t('auth.registerOwner.submitting') : t('auth.registerOwner.submit')}
+          </button>
+        </form>
+
+        <p className="mt-6 text-sm text-brand-muted">
+          {t('auth.login.haveAccount')}{' '}
+          <Link to="/login" className="font-medium text-brand hover:underline">{t('nav.login')}</Link>
+        </p>
+      </div>
+    </section>
+  );
+}

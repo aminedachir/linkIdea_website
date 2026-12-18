@@ -1,0 +1,164 @@
+{
+  "common": { "da": "DA", "viewDetails": "View details", "viewProfile": "View profile", "seeAll": "See all", "language": "Language", "seeking": "Seeking", "range": "Invests", "by": "by", "readMore": "Read article" },
+  "nav": { "projects": "Projects", "investors": "Investors", "howItWorks": "How it works", "articles": "Articles", "faq": "FAQ", "login": "Log in", "join": "Join", "asInvestor": "I'm an investor", "asInvestorHint": "Find projects worth backing", "asOwner": "I have a project", "asOwnerHint": "Present your idea to investors", "menu": "Menu", "close": "Close menu", "dashboard": "Dashboard", "logout": "Log out", "admin": "Admin" },
+  "auth": {
+    "common": { "backHome": "Back to homepage" },
+    "fields": { "fullName": "Full name", "email": "Email", "password": "Password", "phoneOptional": "Phone (optional)", "titleOptional": "Title (optional)", "locationOptional": "Location (optional)", "budgetMin": "Minimum budget (optional)", "budgetMax": "Maximum budget (optional)" },
+    "login": { "title": "Log in", "subtitle": "Enter your email and password to continue.", "submit": "Log in", "submitting": "Signing in…", "noAccount": "No account yet?", "haveAccount": "Already have an account?", "asInvestor": "Investor", "asOwner": "Project owner" },
+    "registerInvestor": { "title": "Create an investor account", "subtitle": "Build your profile to find projects that match your interests.", "submit": "Create account", "submitting": "Creating…" },
+    "registerOwner": { "title": "Create a project owner account", "subtitle": "Create your profile to present your project to investors.", "submit": "Create account", "submitting": "Creating…" },
+    "errors": { "nameRequired": "Full name is required.", "nameLength": "Name must be between 2 and 150 characters.", "emailRequired": "Email is required.", "emailInvalid": "Enter a valid email address.", "passwordRequired": "Password is required.", "passwordTooShort": "Password must be at least 8 characters.", "passwordTooLong": "Password must be at most 128 characters.", "passwordComposition": "Password must contain at least one letter and one digit.", "moneyInvalid": "Enter a valid amount (digits only, up to 2 decimals).", "budgetRange": "Maximum budget must be greater than or equal to minimum.", "invalidCredentials": "Invalid email or password.", "accountInactive": "This account is inactive.", "validation": "Some fields are invalid. Please review.", "network": "Could not reach the server. Please try again.", "generic": "Something went wrong. Please try again." }
+  },
+  "dashboard": {
+    "greeting": "Welcome back", "comingSoon": "Coming soon", "unknownRole": "No known role for this account.",
+    "roles": { "owner": "Project owner", "investor": "Investor", "admin": "Administrator" },
+    "owner": { "myProjects": "My projects", "myProjectsDesc": "Browse your projects and their status.", "addProject": "Add a project", "addProjectDesc": "Submit a new project for review.", "contacts": "Contact requests", "contactsDesc": "Read investor requests and respond." },
+    "investor": { "savedProjects": "Saved projects", "savedProjectsDesc": "Projects you saved to revisit later.", "exploreProjects": "Explore projects", "exploreProjectsDesc": "Browse approved projects.", "contacts": "Contact requests", "contactsDesc": "Requests you sent to project owners." },
+    "admin": { "manageProjects": "Manage projects", "manageProjectsDesc": "Review, approve or reject projects.", "manageUsers": "Manage users", "manageUsersDesc": "View and activate or deactivate accounts." }
+  },
+  "ownerProjects": {
+    "status": { "pending": "Pending review", "approved": "Approved", "rejected": "Rejected", "hidden": "Hidden" },
+    "filters": { "all": "All" },
+    "list": { "title": "My projects", "new": "New project", "edit": "Edit", "empty": "You have not created any project yet.", "loading": "Loading…", "reason": "Rejection reason", "pageOf": "Page {{page}} of {{pages}}" },
+    "form": { "newTitle": "New project", "editTitle": "Edit project", "back": "Back to my projects", "loading": "Loading…", "create": "Create project", "save": "Save changes", "saving": "Saving…" },
+    "detail": { "loading": "Loading…", "notFound": "Project not found.", "back": "Back to my projects", "reason": "Rejection reason", "category": "Category", "stage": "Stage", "amount": "Amount required", "expected": "Expected value", "location": "Location", "businessModel": "Business model", "description": "Description", "edit": "Edit", "delete": "Delete", "deleting": "Deleting…", "confirmDelete": "Are you sure you want to delete this project? This cannot be undone.", "viewPublic": "View public page" },
+    "fields": { "title": "Title", "summary": "Summary", "description": "Description", "stage": "Stage", "category": "Category", "categoryPlaceholder": "Choose a category", "amountRequired": "Amount required (DA)", "expectedValue": "Expected value (DA)", "location": "Location", "businessModel": "Business model" },
+    "errors": { "loadFailed": "Failed to load data.", "summaryShort": "Summary is too short (at least 10 characters).", "descriptionShort": "Description is too short (at least 20 characters).", "stageInvalid": "Invalid stage.", "categoryRequired": "Choose a category." }
+  },
+  "admin": {
+    "title": "Admin",
+    "tabs": { "projects": "Projects", "users": "Users" },
+    "projects": { "loading": "Loading…", "empty": "No projects in this state.", "search": "Search title…", "searchBtn": "Search", "approve": "Approve", "reject": "Reject", "rejectPrompt": "Rejection reason (required):", "reasonRequired": "A reason is required.", "reasonLabel": "Rejection reason", "confirmReject": "Confirm rejection", "cancel": "Cancel", "reason": "Rejection reason", "owner": "Owner", "category": "Category", "stage": "Stage", "amount": "Amount required", "location": "Location", "description": "Description", "back": "Back to projects", "loadFailed": "Failed to load projects.", "actionFailed": "Action failed." },
+    "users": { "loading": "Loading…", "empty": "No users.", "search": "Search by email or name…", "searchBtn": "Search", "allRoles": "All roles", "name": "Name", "email": "Email", "role": "Role", "status": "Status", "actions": "Actions", "active": "Active", "inactive": "Inactive", "activate": "Activate", "deactivate": "Deactivate", "loadFailed": "Failed to load users.", "actionFailed": "Action failed." }
+  },
+  "investorSaved": {
+    "title": "Saved projects",
+    "subtitle": "Projects you saved to revisit later.",
+    "loading": "Loading…",
+    "empty": "You have not saved any project yet.",
+    "explore": "Explore projects",
+    "remove": "Remove",
+    "loadFailed": "Failed to load projects.",
+    "removeFailed": "Failed to remove."
+  },
+  "contacts": {
+    "loading": "Loading…",
+    "loadFailed": "Failed to load requests.",
+    "actionFailed": "Action failed.",
+    "all": "All",
+    "status": { "pending": "Pending", "accepted": "Accepted", "declined": "Declined" },
+    "aboutProject": "About",
+    "accept": "Accept",
+    "decline": "Decline",
+    "inbox": { "title": "Contact requests", "subtitle": "Investors asking to reach you.", "empty": "No requests in this state." },
+    "outbox": { "title": "My requests", "subtitle": "Requests you sent to project owners.", "empty": "You have not sent any request yet." },
+    "modal": {
+      "title": "Contact the project owner",
+      "about": "About",
+      "close": "Close",
+      "message": "Your message",
+      "placeholder": "Write a short message introducing yourself and your interest…",
+      "cancel": "Cancel",
+      "send": "Send",
+      "sending": "Sending…",
+      "sent": "Your request has been sent.",
+      "done": "Done"
+    },
+    "errors": {
+      "messageRequired": "A message is required.",
+      "sendFailed": "Failed to send the request."
+    }
+  },
+  "projects": {
+    "loading": "Loading…",
+    "retry": "Retry",
+    "save": "Save",
+    "saved": "Saved",
+    "contact": "Contact",
+    "status": { "pending": "Pending review", "approved": "Approved", "rejected": "Rejected", "hidden": "Hidden" },
+    "errors": { "network": "Could not reach the server." },
+    "actions": { "save": "Save", "saved": "Saved", "contact": "Contact", "saveFailed": "Failed to save." },
+    "detail": {
+      "back": "Back to projects",
+      "notFoundTitle": "Project not found",
+      "notFoundText": "The project may have been deleted or not approved yet.",
+      "errorTitle": "Could not load the project",
+      "rejectionReason": "Rejection reason",
+      "description": "Description",
+      "businessModel": "Business model",
+      "amountRequired": "Amount required",
+      "expectedValue": "Expected value",
+      "published": "Published",
+      "owner": "Project owner"
+    }
+  },
+  "hero": {
+    "badge": "For Algerian founders and investors", "title": "Your idea deserves an opportunity.",
+    "subtitle": "Link Idea brings young Algerian entrepreneurs and investors together, so a good project does not stay a good idea.",
+    "ctaProjects": "Discover projects", "ctaInvestors": "Find investors", "cardProject": "Your project",
+    "cardInvestor": "Investor", "sampleProject": "Smart irrigation kit",
+    "sampleInvestor": "Agritech, 2M – 10M DA", "connected": "Connected"
+  },
+  "stats": { "projects": "Projects published", "investors": "Active investors", "owners": "Project owners", "connections": "Introductions made" },
+  "featuredProjects": { "title": "Projects looking for investors", "subtitle": "A selection of recently published projects across Algeria." },
+  "featuredInvestors": { "title": "Investors open to new projects", "subtitle": "People and organizations who are actively reviewing ideas." },
+  "how": {
+    "title": "From idea to introduction in four steps", "subtitle": "The same simple path for founders and investors.",
+    "steps": [
+      { "title": "Create your profile", "text": "Join as an investor or a project owner and describe who you are." },
+      { "title": "Publish or browse", "text": "Owners publish a project. Investors filter by sector, stage and budget." },
+      { "title": "Start a conversation", "text": "Send a contact request through the platform when something fits." },
+      { "title": "Build together", "text": "Take the discussion forward and turn the project into a business." }
+    ]
+  },
+  "why": {
+    "title": "Why Link Idea", "subtitle": "A place made for the Algerian market, not a generic directory.",
+    "items": [
+      { "title": "Built for Algeria", "text": "Locations, sectors and budgets reflect the local startup ecosystem, in Dinar." },
+      { "title": "Three languages", "text": "Use the platform in Arabic, French or English and switch at any time." },
+      { "title": "Reviewed projects", "text": "Every project is checked by the team before it becomes public." },
+      { "title": "Direct contact", "text": "Reach the right person through the platform without searching for their details." }
+    ]
+  },
+  "benefits": {
+    "investors": { "title": "For investors", "items": ["Search projects by sector, stage, budget and city", "Save the projects you want to revisit", "Contact owners directly from the project page", "Keep your preferences in one profile"], "cta": "Join as an investor" },
+    "owners": { "title": "For project owners", "items": ["Present your project with images and documents", "Show the amount you need and your business model", "Browse investors and filter by interest and range", "Manage every project from your dashboard"], "cta": "Publish your project" }
+  },
+  "articles": { "title": "Latest articles and news", "subtitle": "Practical reading for founders and investors." },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      { "q": "What is Link Idea?", "a": "A platform that connects young Algerian entrepreneurs and project owners with investors and organizations that support innovative projects." },
+      { "q": "Who can join?", "a": "Investors, companies, incubators, startup founders, students and graduates with a project can create an account." },
+      { "q": "Are projects reviewed?", "a": "Yes. A new project is checked by the Link Idea team and approved before it appears publicly." },
+      { "q": "Who can see full project details?", "a": "Visitors see a summary. Full details and documents are available to registered users." },
+      { "q": "How do I contact an investor or an owner?", "a": "Create an account, open a profile or project and send a contact request from the platform." }
+    ]
+  },
+  "cta": { "title": "Your idea deserves an opportunity.", "text": "Create a profile today and let the right person find your project, or find the project you want to back.", "owner": "Publish your project", "investor": "Join as an investor" },
+  "footer": { "tagline": "Connecting Algerian ideas with the people who can back them.", "platform": "Platform", "join": "Join", "rights": "All rights reserved." },
+  "pending": { "title": "This page arrives in a later phase", "text": "The homepage, navigation and design system are ready. This page is built in the next phases of the plan.", "back": "Back to homepage" },
+  "notFound": { "title": "Page not found", "text": "The address may be wrong or the page may have moved.", "back": "Back to homepage" },
+  "taxonomy": {
+    "categories": { "tech": "Technology", "agri": "Agriculture", "health": "Health", "education": "Education", "energy": "Energy", "commerce": "Commerce" },
+    "stages": { "idea": "Idea", "prototype": "Prototype", "mvp": "Launched MVP", "growth": "Growth" },
+    "locations": { "algiers": "Algiers", "oran": "Oran", "constantine": "Constantine", "annaba": "Annaba", "setif": "Sétif" }
+  },
+  "sample": {
+    "projects": {
+      "p1": { "name": "AgriSense", "desc": "Low-cost soil sensors and a mobile app that tell farmers when to irrigate.", "owner": "Yacine B." },
+      "p2": { "name": "Tabib Link", "desc": "Online appointment booking for private clinics in mid-sized cities.", "owner": "Lina M." },
+      "p3": { "name": "SolarKit DZ", "desc": "Modular rooftop solar kits sized for family homes, with local installation partners.", "owner": "Karim S." }
+    },
+    "investors": {
+      "i1": { "name": "Amel Haddad", "title": "Angel investor", "interests": "Agritech, Energy", "bio": "Former operations director backing early-stage teams with a clear market." },
+      "i2": { "name": "Nadir Cherif", "title": "Managing partner, Cherif Capital", "interests": "Health, Education", "bio": "Invests in services that make everyday life easier for families." },
+      "i3": { "name": "Sofia Benali", "title": "Venture advisor", "interests": "Technology, Commerce", "bio": "Works with founders from first prototype to first customers." }
+    },
+    "articles": {
+      "a1": { "title": "How to write a one-page pitch investors actually read", "excerpt": "Five questions your first page should answer before anything else." },
+      "a2": { "title": "Choosing the right stage to present your project", "excerpt": "Idea, prototype or launched: what each stage tells an investor." },
+      "a3": { "title": "Preparing for a first investor meeting", "excerpt": "What to bring, what to say and what to ask in the first thirty minutes." }
+    }
+  }
+}

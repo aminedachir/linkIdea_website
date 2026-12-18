@@ -1,0 +1,132 @@
+{
+  "common": { "da": "DA", "viewDetails": "Voir les détails", "viewProfile": "Voir le profil", "seeAll": "Tout voir", "language": "Langue", "seeking": "Recherche", "range": "Investit", "by": "par", "readMore": "Lire l'article" },
+  "nav": { "projects": "Projets", "investors": "Investisseurs", "howItWorks": "Comment ça marche", "articles": "Articles", "faq": "FAQ", "login": "Connexion", "join": "Rejoindre", "asInvestor": "Je suis investisseur", "asInvestorHint": "Trouvez des projets à soutenir", "asOwner": "J'ai un projet", "asOwnerHint": "Présentez votre idée aux investisseurs", "menu": "Menu", "close": "Fermer le menu" },
+  "auth": {
+    "common": { "backHome": "Retour à l'accueil" },
+    "fields": {
+      "fullName": "Nom complet",
+      "email": "Email",
+      "password": "Mot de passe",
+      "phoneOptional": "Téléphone (optionnel)",
+      "titleOptional": "Titre (optionnel)",
+      "locationOptional": "Localisation (optionnel)",
+      "budgetMin": "Budget minimum (optionnel)",
+      "budgetMax": "Budget maximum (optionnel)"
+    },
+    "login": {
+      "title": "Connexion",
+      "subtitle": "Entrez votre email et votre mot de passe pour continuer.",
+      "submit": "Se connecter",
+      "submitting": "Connexion…",
+      "noAccount": "Pas encore de compte ?",
+      "haveAccount": "Vous avez déjà un compte ?",
+      "asInvestor": "Investisseur",
+      "asOwner": "Porteur de projet"
+    },
+    "registerInvestor": {
+      "title": "Créer un compte investisseur",
+      "subtitle": "Créez votre profil pour trouver des projets qui vous correspondent.",
+      "submit": "Créer le compte",
+      "submitting": "Création…"
+    },
+    "registerOwner": {
+      "title": "Créer un compte porteur de projet",
+      "subtitle": "Créez votre profil pour présenter votre projet aux investisseurs.",
+      "submit": "Créer le compte",
+      "submitting": "Création…"
+    },
+    "errors": {
+      "nameRequired": "Le nom complet est requis.",
+      "nameLength": "Le nom doit contenir entre 2 et 150 caractères.",
+      "emailRequired": "L'email est requis.",
+      "emailInvalid": "Entrez une adresse email valide.",
+      "passwordRequired": "Le mot de passe est requis.",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères.",
+      "passwordTooLong": "Le mot de passe ne doit pas dépasser 128 caractères.",
+      "passwordComposition": "Le mot de passe doit contenir au moins une lettre et un chiffre.",
+      "moneyInvalid": "Entrez un montant valide (chiffres uniquement, 2 décimales maximum).",
+      "budgetRange": "Le budget maximum doit être supérieur ou égal au minimum.",
+      "invalidCredentials": "Email ou mot de passe invalide.",
+      "accountInactive": "Ce compte est inactif.",
+      "validation": "Certains champs sont invalides. Vérifiez-les.",
+      "network": "Impossible de joindre le serveur. Réessayez.",
+      "generic": "Une erreur est survenue. Réessayez."
+    }
+  },
+  "hero": {
+    "badge": "Pour les porteurs de projets et investisseurs algériens",
+    "title": "Votre idée mérite une opportunité.",
+    "subtitle": "Link Idea réunit les jeunes entrepreneurs algériens et les investisseurs, pour qu'un bon projet ne reste pas seulement une bonne idée.",
+    "ctaProjects": "Découvrir les projets",
+    "ctaInvestors": "Trouver des investisseurs",
+    "cardProject": "Votre projet",
+    "cardInvestor": "Investisseur",
+    "sampleProject": "Kit d'irrigation intelligent",
+    "sampleInvestor": "Agritech, 2M – 10M DA",
+    "connected": "Mis en relation"
+  },
+  "stats": { "projects": "Projets publiés", "investors": "Investisseurs actifs", "owners": "Porteurs de projets", "connections": "Mises en relation" },
+  "featuredProjects": { "title": "Des projets en quête d'investisseurs", "subtitle": "Une sélection de projets récemment publiés partout en Algérie." },
+  "featuredInvestors": { "title": "Des investisseurs ouverts aux nouveaux projets", "subtitle": "Des personnes et organisations qui étudient activement des idées." },
+  "how": {
+    "title": "De l'idée à la rencontre en quatre étapes",
+    "subtitle": "Le même parcours simple pour les porteurs de projets et les investisseurs.",
+    "steps": [
+      { "title": "Créez votre profil", "text": "Rejoignez la plateforme comme investisseur ou porteur de projet et présentez-vous." },
+      { "title": "Publiez ou explorez", "text": "Les porteurs publient un projet. Les investisseurs filtrent par secteur, stade et budget." },
+      { "title": "Engagez la conversation", "text": "Envoyez une demande de contact via la plateforme quand un projet vous correspond." },
+      { "title": "Construisez ensemble", "text": "Poursuivez la discussion et transformez le projet en entreprise." }
+    ]
+  },
+  "why": {
+    "title": "Pourquoi Link Idea",
+    "subtitle": "Un espace conçu pour le marché algérien, pas un annuaire générique.",
+    "items": [
+      { "title": "Pensé pour l'Algérie", "text": "Villes, secteurs et budgets reflètent l'écosystème local, en Dinar." },
+      { "title": "Trois langues", "text": "Utilisez la plateforme en arabe, français ou anglais et changez à tout moment." },
+      { "title": "Projets vérifiés", "text": "Chaque projet est examiné par l'équipe avant d'être rendu public." },
+      { "title": "Contact direct", "text": "Joignez la bonne personne via la plateforme, sans chercher ses coordonnées." }
+    ]
+  },
+  "benefits": {
+    "investors": { "title": "Pour les investisseurs", "items": ["Recherchez par secteur, stade, budget et ville", "Enregistrez les projets à revoir", "Contactez les porteurs depuis la page du projet", "Gardez vos préférences dans un seul profil"], "cta": "Rejoindre comme investisseur" },
+    "owners": { "title": "Pour les porteurs de projets", "items": ["Présentez votre projet avec images et documents", "Indiquez le montant recherché et votre modèle économique", "Parcourez les investisseurs par intérêt et budget", "Gérez tous vos projets depuis votre tableau de bord"], "cta": "Publier votre projet" }
+  },
+  "articles": { "title": "Derniers articles et actualités", "subtitle": "Des lectures pratiques pour porteurs de projets et investisseurs." },
+  "faq": {
+    "title": "Vos questions, nos réponses",
+    "items": [
+      { "q": "Qu'est-ce que Link Idea ?", "a": "Une plateforme qui met en relation les jeunes entrepreneurs et porteurs de projets algériens avec des investisseurs et organisations qui soutiennent l'innovation." },
+      { "q": "Qui peut s'inscrire ?", "a": "Les investisseurs, entreprises, incubateurs, fondateurs de startups, étudiants et diplômés porteurs d'un projet." },
+      { "q": "Les projets sont-ils vérifiés ?", "a": "Oui. Un nouveau projet est examiné par l'équipe Link Idea et approuvé avant d'apparaître publiquement." },
+      { "q": "Qui voit les détails complets d'un projet ?", "a": "Les visiteurs voient un résumé. Les détails complets et documents sont réservés aux utilisateurs inscrits." },
+      { "q": "Comment contacter un investisseur ou un porteur ?", "a": "Créez un compte, ouvrez un profil ou un projet et envoyez une demande de contact depuis la plateforme." }
+    ]
+  },
+  "cta": { "title": "Votre idée mérite une opportunité.", "text": "Créez un profil aujourd'hui et laissez la bonne personne trouver votre projet, ou trouvez celui que vous voulez soutenir.", "owner": "Publier votre projet", "investor": "Rejoindre comme investisseur" },
+  "footer": { "tagline": "Relier les idées algériennes à ceux qui peuvent les soutenir.", "platform": "Plateforme", "join": "Rejoindre", "rights": "Tous droits réservés." },
+  "pending": { "title": "Cette page arrive dans une prochaine phase", "text": "La page d'accueil, la navigation et le système de design sont prêts. Cette page sera construite dans les phases suivantes du plan.", "back": "Retour à l'accueil" },
+  "notFound": { "title": "Page introuvable", "text": "L'adresse est peut-être incorrecte ou la page a été déplacée.", "back": "Retour à l'accueil" },
+  "taxonomy": {
+    "categories": { "tech": "Technologie", "agri": "Agriculture", "health": "Santé", "education": "Éducation", "energy": "Énergie", "commerce": "Commerce" },
+    "stages": { "idea": "Idée", "prototype": "Prototype", "mvp": "MVP lancé", "growth": "Croissance" },
+    "locations": { "algiers": "Alger", "oran": "Oran", "constantine": "Constantine", "annaba": "Annaba", "setif": "Sétif" }
+  },
+  "sample": {
+    "projects": {
+      "p1": { "name": "AgriSense", "desc": "Capteurs de sol à bas coût et application mobile indiquant aux agriculteurs quand irriguer.", "owner": "Yacine B." },
+      "p2": { "name": "Tabib Link", "desc": "Prise de rendez-vous en ligne pour les cliniques privées des villes moyennes.", "owner": "Lina M." },
+      "p3": { "name": "SolarKit DZ", "desc": "Kits solaires modulaires pour toitures de maisons familiales, avec des installateurs locaux.", "owner": "Karim S." }
+    },
+    "investors": {
+      "i1": { "name": "Amel Haddad", "title": "Investisseuse providentielle", "interests": "Agritech, Énergie", "bio": "Ancienne directrice des opérations, elle soutient des équipes early-stage avec un marché clair." },
+      "i2": { "name": "Nadir Cherif", "title": "Associé gérant, Cherif Capital", "interests": "Santé, Éducation", "bio": "Investit dans des services qui simplifient le quotidien des familles." },
+      "i3": { "name": "Sofia Benali", "title": "Conseillère en capital-risque", "interests": "Technologie, Commerce", "bio": "Accompagne les fondateurs du premier prototype aux premiers clients." }
+    },
+    "articles": {
+      "a1": { "title": "Rédiger un pitch d'une page que les investisseurs lisent vraiment", "excerpt": "Cinq questions auxquelles votre première page doit répondre avant tout." },
+      "a2": { "title": "Choisir le bon stade pour présenter votre projet", "excerpt": "Idée, prototype ou lancement : ce que chaque stade dit à un investisseur." },
+      "a3": { "title": "Préparer un premier rendez-vous avec un investisseur", "excerpt": "Quoi apporter, quoi dire et quoi demander pendant les trente premières minutes." }
+    }
+  }
+}

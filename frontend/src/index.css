@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'DM Sans', 'Tajawal', system-ui, sans-serif;
+}
+[dir='rtl'] {
+  --font-sans: 'Tajawal', 'DM Sans', system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+  body {
+    @apply bg-brand-bg text-brand-ink antialiased;
+    font-family: var(--font-sans);
+  }
+  :focus-visible { @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-white rounded-md; }
+  h1, h2, h3 { @apply text-brand-navy; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section-y { @apply py-20 sm:py-28; }
+}
+
+/* Orbit dot travelling along the hero ellipse */
+@keyframes orbit {
+  to { offset-distance: 100%; }
+}
+.orbit-dot {
+  offset-path: path('M 20,130 a 240,90 0 1,0 480,0 a 240,90 0 1,0 -480,0');
+  offset-distance: 0%;
+  animation: orbit 12s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .orbit-dot { animation: none; offset-distance: 22%; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
